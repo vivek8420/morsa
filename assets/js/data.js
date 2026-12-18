@@ -88,7 +88,7 @@
       name: "Morsa Corporation",
       phone: "+91 99790 36052",
       phoneRaw: "919979036052",
-      email: "info@morsa.in",
+      email: "morsacorporation@gmail.com",
       web: "www.morsa.in",
       address: "Ramnagar Ind. Area, Street No.3, Aji Vasahat, 80 Feet Road, Rajkot – 360 003, Gujarat, India",
     },
