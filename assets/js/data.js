@@ -11,14 +11,7 @@
   const BASE = ["High fatigue life", "Halogen free", "RoHS compliant", "UV resistant", "High impact strength", "Abrasion resistant"];
 
   const CATEGORIES = [
-    { id: "glands", name: "Cable Glands & Plugs" },
-    { id: "conduit", name: "Flexible Conduit" },
-    { id: "fittings", name: "Conduit Fittings" },
-    { id: "clamps", name: "Clamps & Clips" },
-    { id: "sleeves", name: "Sleeves & Heat Shrink" },
-    { id: "ties", name: "Cable Ties" },
     { id: "panel", name: "Panel Hardware" },
-    { id: "lighting", name: "Machine Lights" },
   ];
 
   const PRODUCTS = [

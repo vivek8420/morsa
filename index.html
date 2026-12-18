@@ -19,8 +19,6 @@
     <nav class="nav__links" id="navLinks">
       <a href="#about">About</a>
       <a href="#products">Products</a>
-      <a href="#tools">Selector Tools</a>
-      <a href="#ip">IP Ratings</a>
       <a href="#temps">Temperature</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -47,7 +45,6 @@
         <p class="hero__sub">IP68-rated cable glands, conduit fittings and panel hardware, manufactured in Rajkot, India for control panels, machinery and enclosures that can't afford to fail.</p>
         <div class="hero__cta">
           <a href="#products" class="btn btn--primary">Explore Catalogue</a>
-          <a href="#tools" class="btn btn--ghost">Find the right gland →</a>
         </div>
         <div class="hero__chips">
           <span class="chip"><i></i>IP68</span><span class="chip"><i></i>Polyamide 6</span><span class="chip"><i></i>Make in India</span>
@@ -133,127 +130,6 @@
       <div class="filters reveal" id="filters"></div>
       <p class="results mono" id="resultsInfo"></p>
       <div class="grid" id="productGrid"></div>
-    </div>
-  </section>
-
-  <!-- TOOLS -->
-  <section class="section" id="tools">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <div>
-          <p class="eyebrow">Interactive selectors</p>
-          <h2 class="h2">Spec it in seconds</h2>
-        </div>
-        <div class="tabs" role="tablist" id="toolTabs">
-          <button class="tab is-active" data-tool="gland" role="tab">Cable Gland Finder</button>
-          <button class="tab" data-tool="conduit" role="tab">Conduit Sizer</button>
-          <button class="tab" data-tool="shrink" role="tab">Heat Shrink Picker</button>
-        </div>
-      </div>
-
-      <!-- Gland finder -->
-      <div class="tool is-active reveal" data-panel="gland">
-        <div class="tool__controls">
-          <label class="lbl">Cable outer diameter</label>
-          <div class="dial">
-            <svg viewBox="0 0 200 200" class="dial__svg">
-              <circle cx="100" cy="100" r="80" class="dial__ring" />
-              <circle cx="100" cy="100" r="58" class="dial__cable" id="cableCircle" />
-              <circle cx="100" cy="100" r="22" class="dial__core" id="cableCore" />
-            </svg>
-            <div class="dial__val"><b id="glandVal">10.0</b><span>mm</span></div>
-          </div>
-          <input type="range" id="glandRange" min="2" max="48" step="0.5" value="10" class="range" />
-          <div class="seg" id="glandMaterial">
-            <button class="is-active" data-v="all">All</button>
-            <button data-v="pa-gland">Polyamide</button>
-            <button data-v="metal-gland">Brass</button>
-            <button data-v="spiral-gland">Spiral</button>
-          </div>
-          <div class="seg" id="glandThread">
-            <button class="is-active" data-v="all">PG + Metric</button>
-            <button data-v="PG">PG only</button>
-            <button data-v="M">Metric only</button>
-          </div>
-        </div>
-        <div class="tool__out">
-          <div class="tool__summary" id="glandSummary"></div>
-          <div class="matches" id="glandMatches"></div>
-        </div>
-      </div>
-
-      <!-- Conduit sizer -->
-      <div class="tool reveal" data-panel="conduit">
-        <div class="tool__controls">
-          <label class="lbl">Number of cables <b id="nCablesVal" class="mono">6</b></label>
-          <input type="range" id="nCables" min="1" max="40" value="6" class="range" />
-          <label class="lbl">Cable diameter <b id="dCableVal" class="mono">6.0 mm</b></label>
-          <input type="range" id="dCable" min="1" max="30" step="0.5" value="6" class="range" />
-          <label class="lbl">Fill factor <b id="fillVal" class="mono">40%</b></label>
-          <input type="range" id="fill" min="25" max="60" step="5" value="40" class="range" />
-          <div class="bundle"><canvas id="bundleCanvas" width="260" height="260"></canvas></div>
-          <p class="note">Estimate only — required ID = √(n ÷ fill) × d. Always confirm bend radius and installation conditions.</p>
-        </div>
-        <div class="tool__out">
-          <div class="tool__summary" id="conduitSummary"></div>
-          <div class="matches" id="conduitMatches"></div>
-        </div>
-      </div>
-
-      <!-- Heat shrink picker -->
-      <div class="tool reveal" data-panel="shrink">
-        <div class="tool__controls">
-          <label class="lbl">Diameter of what you're covering</label>
-          <div class="shrinkviz">
-            <div class="shrinkviz__tube" id="shrinkTube"></div>
-            <div class="shrinkviz__wire" id="shrinkWire"></div>
-          </div>
-          <input type="range" id="shrinkRange" min="0.5" max="90" step="0.5" value="8" class="range" />
-          <div class="dial__val dial__val--inline"><b id="shrinkVal">8.0</b><span>mm</span></div>
-          <button class="btn btn--ghost btn--sm" id="shrinkAnimate">▶ Play shrink animation</button>
-        </div>
-        <div class="tool__out">
-          <div class="tool__summary" id="shrinkSummary"></div>
-          <div class="matches" id="shrinkMatches"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- IP RATINGS -->
-  <section class="section section--dark" id="ip">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <div>
-          <p class="eyebrow">Why IP68 matters</p>
-          <h2 class="h2">Decode any IP rating</h2>
-        </div>
-      </div>
-      <div class="ip reveal">
-        <div class="ip__code">
-          <span class="ip__ip">IP</span>
-          <button class="ip__digit" id="ipSolid" aria-label="Solid protection digit">6</button>
-          <button class="ip__digit" id="ipLiquid" aria-label="Liquid protection digit">8</button>
-        </div>
-        <div class="ip__pickers">
-          <div>
-            <p class="lbl">1st digit — solids</p>
-            <div class="ip__row" id="solidRow"></div>
-            <p class="ip__desc" id="solidDesc"></p>
-          </div>
-          <div>
-            <p class="lbl">2nd digit — liquids</p>
-            <div class="ip__row" id="liquidRow"></div>
-            <p class="ip__desc" id="liquidDesc"></p>
-          </div>
-          <div class="ip__products" id="ipProducts"></div>
-        </div>
-      </div>
-      <div class="ipfacts">
-        <div class="ipfact reveal"><h4>Dust-tight</h4><p>Zero ingress of dust or fine particulate into the enclosure over the full service life.</p></div>
-        <div class="ipfact reveal"><h4>Continuous immersion</h4><p>Rated beyond splash-proof — safe for washdown areas and outdoor, exposed installs.</p></div>
-        <div class="ipfact reveal"><h4>Wide temp. range</h4><p>Consistent seal integrity from −30°C cold-store use up to +100°C near-motor mounting.</p></div>
-      </div>
     </div>
   </section>
 
