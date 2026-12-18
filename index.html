@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MORSA — The Prime Protection | Cable Glands, Conduit & Panel Accessories</title>
+  <meta name="description" content="IP68-rated cable glands, flexible conduit, fittings and panel hardware manufactured in Rajkot, India by Morsa Corporation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo"><img src="assets/img/logo.png" alt="MORSA — The Prime Protection" /></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#tools">Selector Tools</a>
+      <a href="#ip">IP Ratings</a>
+      <a href="#temps">Temperature</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="btn btn--ghost nav__cart" id="cartBtn" aria-label="Open enquiry list">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5h11l-1.5 9h-9z"/><path d="M9 5 8 2H3"/><circle cx="10" cy="19" r="1.6"/><circle cx="18" cy="19" r="1.6"/></svg>
+        <span>Enquiry</span><b class="badge" id="cartCount">0</b>
+      </button>
+      <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">Panel &amp; Cable Management Accessories</p>
+        <h1 class="hero__title">
+          <span class="line">Engineered for the</span>
+          <span class="line">load. Sealed for</span>
+          <span class="line accent" id="typeTarget">every condition.</span>
+        </h1>
+        <p class="hero__sub">IP68-rated cable glands, conduit fittings and panel hardware, manufactured in Rajkot, India for control panels, machinery and enclosures that can't afford to fail.</p>
+        <div class="hero__cta">
+          <a href="#products" class="btn btn--primary">Explore Catalogue</a>
+          <a href="#tools" class="btn btn--ghost">Find the right gland →</a>
+        </div>
+        <div class="hero__chips">
+          <span class="chip"><i></i>IP68</span><span class="chip"><i></i>Polyamide 6</span><span class="chip"><i></i>Make in India</span>
+        </div>
+      </div>
+      <div class="hero__visual tilt" data-tilt>
+        <div class="hero__card">
+          <img src="assets/img/hero-range.png" alt="MORSA cable glands, lock nuts, conduit fittings and flexible pipe" />
+          <div class="hero__card-foot mono">CABLE GLANDS · LOCK NUTS · CONDUIT FITTINGS · FLEXIBLE PIPE</div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track mono" id="marquee"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="about__text reveal">
+        <p class="eyebrow">Who we are</p>
+        <h2 class="h2">About MORSA</h2>
+        <p>Morsa Corporation designs and manufactures panel accessories out of Rajkot, Gujarat — cable glands, conduit fittings, lock nuts, machine lights and the smaller hardware that keeps an electrical enclosure sealed, organised and safe.</p>
+        <p>Our focus stays narrow on purpose: panel accessories, built to a consistent IP68 standard, with a catalogue wide enough to spec an entire panel from one source.</p>
+        <blockquote>“We leave no stone unturned to ensure a long and healthy customer relationship.”</blockquote>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><b data-count="18" data-suffix="+">0</b><span>Product lines</span></div>
+        <div class="stat"><b data-prefix="IP" data-count="68">0</b><span>Protection class</span></div>
+        <div class="stat"><b data-count="16">0</b><span>Thread sizes, PG &amp; Metric</span></div>
+        <div class="stat"><b data-count="100" data-suffix="%">0</b><span>Made in India</span></div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <h3 class="h3 reveal">Why panel builders choose MORSA</h3>
+      <div class="why">
+        <article class="why__card reveal tilt" data-tilt>
+          <div class="why__icon"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h4>IP68 as standard</h4><p>Every gland, nut and fitting in the core range is rated to IP68 — not offered as an upgrade.</p>
+        </article>
+        <article class="why__card reveal tilt" data-tilt>
+          <div class="why__icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
+          <h4>One-source range</h4><p>Glands, conduit, trays, hinges and terminal hardware — spec a full panel without switching vendors.</p>
+        </article>
+        <article class="why__card reveal tilt" data-tilt>
+          <div class="why__icon"><svg viewBox="0 0 24 24"><path d="M14 14.8V4a2 2 0 1 0-4 0v10.8a4 4 0 1 0 4 0z"/></svg></div>
+          <h4>-30°C to +100°C</h4><p>Polyamide 6 construction rated for the full temperature swing of an industrial floor or outdoor kiosk.</p>
+        </article>
+        <article class="why__card reveal tilt" data-tilt>
+          <div class="why__icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z"/></svg></div>
+          <h4>Easy to assemble</h4><p>Consistent thread geometry across PG and metric sizes means faster, repeatable panel builds.</p>
+        </article>
+      </div>
+
+      <div class="apps reveal">
+        <h3 class="h3">Where MORSA parts get specified</h3>
+        <div class="apps__grid">
+          <div class="app" style="--i:0"><span>01</span>Control &amp; Distribution Panels</div>
+          <div class="app" style="--i:1"><span>02</span>Solar &amp; Renewable Installations</div>
+          <div class="app" style="--i:2"><span>03</span>Machine Building &amp; OEM Skids</div>
+          <div class="app" style="--i:3"><span>04</span>Infrastructure &amp; Outdoor Enclosures</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section section--alt" id="products">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Product Catalogue 2026</p>
+          <h2 class="h2">The full range</h2>
+        </div>
+        <div class="search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="search" type="search" placeholder="Search products or part codes (e.g. ECG-B-04, PG16)…" autocomplete="off" />
+          <kbd>/</kbd>
+        </div>
+      </div>
+      <div class="filters reveal" id="filters"></div>
+      <p class="results mono" id="resultsInfo"></p>
+      <div class="grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="section" id="tools">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Interactive selectors</p>
+          <h2 class="h2">Spec it in seconds</h2>
+        </div>
+        <div class="tabs" role="tablist" id="toolTabs">
+          <button class="tab is-active" data-tool="gland" role="tab">Cable Gland Finder</button>
+          <button class="tab" data-tool="conduit" role="tab">Conduit Sizer</button>
+          <button class="tab" data-tool="shrink" role="tab">Heat Shrink Picker</button>
+        </div>
+      </div>
+
+      <!-- Gland finder -->
+      <div class="tool is-active reveal" data-panel="gland">
+        <div class="tool__controls">
+          <label class="lbl">Cable outer diameter</label>
+          <div class="dial">
+            <svg viewBox="0 0 200 200" class="dial__svg">
+              <circle cx="100" cy="100" r="80" class="dial__ring" />
+              <circle cx="100" cy="100" r="58" class="dial__cable" id="cableCircle" />
+              <circle cx="100" cy="100" r="22" class="dial__core" id="cableCore" />
+            </svg>
+            <div class="dial__val"><b id="glandVal">10.0</b><span>mm</span></div>
+          </div>
+          <input type="range" id="glandRange" min="2" max="48" step="0.5" value="10" class="range" />
+          <div class="seg" id="glandMaterial">
+            <button class="is-active" data-v="all">All</button>
+            <button data-v="pa-gland">Polyamide</button>
+            <button data-v="metal-gland">Brass</button>
+            <button data-v="spiral-gland">Spiral</button>
+          </div>
+          <div class="seg" id="glandThread">
+            <button class="is-active" data-v="all">PG + Metric</button>
+            <button data-v="PG">PG only</button>
+            <button data-v="M">Metric only</button>
+          </div>
+        </div>
+        <div class="tool__out">
+          <div class="tool__summary" id="glandSummary"></div>
+          <div class="matches" id="glandMatches"></div>
+        </div>
+      </div>
+
+      <!-- Conduit sizer -->
+      <div class="tool reveal" data-panel="conduit">
+        <div class="tool__controls">
+          <label class="lbl">Number of cables <b id="nCablesVal" class="mono">6</b></label>
+          <input type="range" id="nCables" min="1" max="40" value="6" class="range" />
+          <label class="lbl">Cable diameter <b id="dCableVal" class="mono">6.0 mm</b></label>
+          <input type="range" id="dCable" min="1" max="30" step="0.5" value="6" class="range" />
+          <label class="lbl">Fill factor <b id="fillVal" class="mono">40%</b></label>
+          <input type="range" id="fill" min="25" max="60" step="5" value="40" class="range" />
+          <div class="bundle"><canvas id="bundleCanvas" width="260" height="260"></canvas></div>
+          <p class="note">Estimate only — required ID = √(n ÷ fill) × d. Always confirm bend radius and installation conditions.</p>
+        </div>
+        <div class="tool__out">
+          <div class="tool__summary" id="conduitSummary"></div>
+          <div class="matches" id="conduitMatches"></div>
+        </div>
+      </div>
+
+      <!-- Heat shrink picker -->
+      <div class="tool reveal" data-panel="shrink">
+        <div class="tool__controls">
+          <label class="lbl">Diameter of what you're covering</label>
+          <div class="shrinkviz">
+            <div class="shrinkviz__tube" id="shrinkTube"></div>
+            <div class="shrinkviz__wire" id="shrinkWire"></div>
+          </div>
+          <input type="range" id="shrinkRange" min="0.5" max="90" step="0.5" value="8" class="range" />
+          <div class="dial__val dial__val--inline"><b id="shrinkVal">8.0</b><span>mm</span></div>
+          <button class="btn btn--ghost btn--sm" id="shrinkAnimate">▶ Play shrink animation</button>
+        </div>
+        <div class="tool__out">
+          <div class="tool__summary" id="shrinkSummary"></div>
+          <div class="matches" id="shrinkMatches"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IP RATINGS -->
+  <section class="section section--dark" id="ip">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Why IP68 matters</p>
+          <h2 class="h2">Decode any IP rating</h2>
+        </div>
+      </div>
+      <div class="ip reveal">
+        <div class="ip__code">
+          <span class="ip__ip">IP</span>
+          <button class="ip__digit" id="ipSolid" aria-label="Solid protection digit">6</button>
+          <button class="ip__digit" id="ipLiquid" aria-label="Liquid protection digit">8</button>
+        </div>
+        <div class="ip__pickers">
+          <div>
+            <p class="lbl">1st digit — solids</p>
+            <div class="ip__row" id="solidRow"></div>
+            <p class="ip__desc" id="solidDesc"></p>
+          </div>
+          <div>
+            <p class="lbl">2nd digit — liquids</p>
+            <div class="ip__row" id="liquidRow"></div>
+            <p class="ip__desc" id="liquidDesc"></p>
+          </div>
+          <div class="ip__products" id="ipProducts"></div>
+        </div>
+      </div>
+      <div class="ipfacts">
+        <div class="ipfact reveal"><h4>Dust-tight</h4><p>Zero ingress of dust or fine particulate into the enclosure over the full service life.</p></div>
+        <div class="ipfact reveal"><h4>Continuous immersion</h4><p>Rated beyond splash-proof — safe for washdown areas and outdoor, exposed installs.</p></div>
+        <div class="ipfact reveal"><h4>Wide temp. range</h4><p>Consistent seal integrity from −30°C cold-store use up to +100°C near-motor mounting.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEMPERATURE -->
+  <section class="section" id="temps">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Operating envelope</p>
+          <h2 class="h2">Temperature ratings at a glance</h2>
+        </div>
+        <div class="temp__probe">
+          <label class="lbl">Your site temperature <b id="probeVal" class="mono">25°C</b></label>
+          <input type="range" id="probe" min="-100" max="300" value="25" class="range" />
+        </div>
+      </div>
+      <div class="temp reveal" id="tempChart"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--dark contact" id="contact">
+    <div class="wrap contact__inner">
+      <div class="reveal">
+        <p class="eyebrow">Get in touch</p>
+        <h2 class="h2">Let's spec your next panel build.</h2>
+        <p class="contact__lead">From a single cable gland to a full enclosure bill of materials — reach out for datasheets, samples or a quote.</p>
+        <ul class="contact__list">
+          <li><span>Phone</span><a href="tel:+919979036052">+91 99790 36052</a></li>
+          <li><span>Email</span><a href="mailto:info@morsa.in">info@morsa.in</a></li>
+          <li><span>Web</span><a href="https://www.morsa.in" target="_blank" rel="noopener">www.morsa.in</a></li>
+          <li><span>Address</span><a href="https://www.google.com/maps/search/?api=1&query=Aji+Vasahat+Rajkot+360003" target="_blank" rel="noopener">Ramnagar Ind. Area, Street No.3, Aji Vasahat, 80 Feet Road, Rajkot – 360 003, Gujarat, India</a></li>
+        </ul>
+        <div class="contact__tags">
+          <div><span>Material</span>Polyamide 6</div>
+          <div><span>Protection</span>IP67 / IP68</div>
+          <div><span>Manufacturing</span>Make in India</div>
+          <div><span>Reach</span>Pan-India Supply</div>
+        </div>
+      </div>
+      <form class="form reveal" id="contactForm">
+        <h3>Request a quote</h3>
+        <div class="form__row">
+          <label>Name<input name="name" required /></label>
+          <label>Company<input name="company" /></label>
+        </div>
+        <div class="form__row">
+          <label>Phone<input name="phone" type="tel" /></label>
+          <label>Email<input name="email" type="email" /></label>
+        </div>
+        <label>Message<textarea name="message" rows="4" placeholder="Parts, quantities, application…"></textarea></label>
+        <label class="check"><input type="checkbox" name="includeCart" checked /> <span>Include my enquiry list (<b id="formCartCount">0</b> items)</span></label>
+        <div class="form__actions">
+          <button type="submit" class="btn btn--primary" data-via="email">Send via Email</button>
+          <button type="submit" class="btn btn--whatsapp" data-via="whatsapp">Send via WhatsApp</button>
+        </div>
+        <p class="note">Opens your email or WhatsApp app with the message pre-filled — nothing is stored on a server.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <img src="assets/img/logo.png" alt="MORSA" />
+      <p class="mono">MORSA CORPORATION · MFG. OF ALL TYPES OF PANEL ACCESSORIES · RAJKOT, GUJARAT</p>
+      <p class="mono">© <span id="year"></span> Morsa Corporation</p>
+    </div>
+  </footer>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close aria-label="Close">✕</button>
+      <button class="modal__nav modal__nav--prev" id="modalPrev" aria-label="Previous product">‹</button>
+      <button class="modal__nav modal__nav--next" id="modalNext" aria-label="Next product">›</button>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close-drawer></div>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h3>Enquiry list</h3>
+        <button class="modal__close" data-close-drawer aria-label="Close">✕</button>
+      </div>
+      <div class="drawer__items" id="cartItems"></div>
+      <div class="drawer__foot">
+        <button class="btn btn--ghost btn--sm" id="cartClear">Clear all</button>
+        <a href="#contact" class="btn btn--primary" id="cartCheckout" data-close-drawer>Request quote →</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+  <button class="totop" id="totop" aria-label="Back to top">↑</button>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
