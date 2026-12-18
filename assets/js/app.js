@@ -491,50 +491,6 @@
   }));
 
   /* =========================================================
-     TEMPERATURE CHART
-     ========================================================= */
-  const TMIN = -100, TMAX = 300;
-  const tPct = (v) => ((Math.min(v, TMAX) - TMIN) / (TMAX - TMIN)) * 100;
-  function tColor(v) {
-    const stops = [[-100, [38, 120, 200]], [0, [94, 194, 242]], [80, [247, 185, 85]], [150, [239, 107, 58]], [500, [190, 40, 40]]];
-    for (let i = 1; i < stops.length; i++) if (v <= stops[i][0]) {
-      const [a, ca] = stops[i - 1], [b, cb] = stops[i], k = (v - a) / (b - a);
-      return `rgb(${ca.map((c, j) => Math.round(c + (cb[j] - c) * k)).join(",")})`;
-    }
-    return "rgb(190,40,40)";
-  }
-  (function renderTemp() {
-    const el = $("#tempChart");
-    const items = PRODUCTS.filter((p) => p.temp).sort((a, b) => (b.temp[1] - b.temp[0]) - (a.temp[1] - a.temp[0]));
-    el.innerHTML = items.map((p, i) => `<div class="trow" data-id="${p.id}" data-min="${p.temp[0]}" data-max="${p.temp[1]}">
-      <span class="trow__name" title="${esc(p.name)}">${esc(p.name)}</span>
-      <div class="trow__track"><div class="trow__bar ${p.temp[1] > TMAX ? "is-clipped" : ""}" style="left:${tPct(p.temp[0])}%;width:${tPct(p.temp[1]) - tPct(p.temp[0])}%;background:linear-gradient(90deg,${tColor(p.temp[0])},${tColor(p.temp[1])});animation-delay:${i * 40}ms"></div>
-      <span class="trow__lbl" style="${p.temp[1] > TMAX ? "right:0;top:-14px" : `left:calc(${tPct(p.temp[1])}% + 6px)`}">${p.temp[0]}°C → ${p.temp[1]}°C</span></div></div>`).join("") +
-      `<div class="temp__axis">${[-100, -50, 0, 50, 100, 150, 200, 250, 300].map((v) => `<span style="left:${tPct(v)}%">${v}°</span>`).join("")}</div>
-      <div class="temp__zero" id="tZero"></div><div class="temp__line" id="tLine"></div>`;
-    el.addEventListener("click", (e) => { const r = e.target.closest(".trow"); if (r) openModal(r.dataset.id); });
-    const probe = $("#probe");
-    probe.min = TMIN; probe.max = TMAX; paintRange(probe);
-    function place() {
-      const track = $(".trow__track", el);
-      if (!track) return;
-      const er = el.getBoundingClientRect(), tr = track.getBoundingClientRect();
-      const x = (v) => tr.left - er.left + (tPct(v) / 100) * tr.width;
-      const v = +probe.value;
-      $("#probeVal").textContent = v + "°C";
-      const line = $("#tLine");
-      line.style.left = x(v) + "px"; line.dataset.v = v + "°C";
-      $("#tZero").style.left = x(0) + "px";
-      let ok = 0;
-      $$(".trow", el).forEach((r) => { const inR = v >= +r.dataset.min && v <= +r.dataset.max; r.classList.toggle("is-out", !inR); ok += inR; });
-      line.dataset.v = `${v}°C · ${ok} suitable`;
-    }
-    probe.addEventListener("input", place);
-    addEventListener("resize", place);
-    setTimeout(place, 50);
-  })();
-
-  /* =========================================================
      CONTACT FORM → mailto / WhatsApp
      ========================================================= */
   let via = "email";
