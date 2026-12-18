@@ -71,8 +71,15 @@
     {
       id: "rubber-pvc-grommets", name: "Rubber PVC Grommets and Closures", cat: "panel", img: "grommets", tag: "Panel accessory",
       desc: "Push-fit closures for sealing unused holes and cable pass-throughs.",
+      specs: [], features: [], tables: [],
     },
   ];
+
+  PRODUCTS.forEach((p) => {
+    p.specs = p.specs || [];
+    p.features = p.features || [];
+    p.tables = p.tables || [];
+  });
 
   window.MORSA = {
     CATEGORIES,
