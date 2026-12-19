@@ -317,9 +317,7 @@
         <div class="card__body">
           <span class="card__cat">${esc(catName[p.cat])}</span>
           <h3 class="card__title">${hl(p.name, query)}</h3>
-          ${hit ? `<span class="card__hit">matches ${esc(hit.cell)}</span>` : `<p class="card__desc">${esc(p.desc)}</p>`}
           <div class="card__foot">
-            <span class="card__meta">${variants ? variants + " variants" : "Ask for sizes"}${p.temp ? ` · ${p.temp[0]}°…${p.temp[1]}°C` : ""}</span>
             <button class="card__add" data-id="${p.id}" aria-label="Add ${esc(p.name)} to enquiry">+</button>
           </div>
         </div></article>`;
@@ -361,8 +359,6 @@
       <div class="pd__info">
         <p class="eyebrow">${esc(catName[p.cat])}</p>
         <h2 id="modalTitle">${esc(p.name)}</h2>
-        <p>${esc(p.desc)}</p>
-        ${p.features.length ? `<div class="pd__features">${p.features.map((f) => `<span>${esc(f)}</span>`).join("")}</div>` : ""}
         <div class="pd__actions">
           <button class="btn btn--primary" id="pdAdd">+ Add to enquiry</button>
           <a class="btn btn--ghost" href="https://wa.me/${COMPANY.phoneRaw}?text=${encodeURIComponent(`Hello MORSA, I'd like a quote / datasheet for: ${p.name}`)}" target="_blank" rel="noopener">Ask on WhatsApp</a>
