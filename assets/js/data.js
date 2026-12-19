@@ -20,10 +20,10 @@
   const PRODUCTS = [
     /* ---------------- CABLE GLANDS & PLUGS (from All Product Data Sheet) ---------------- */
     {
-      id: "cable-glands-pa6", name: "Cable Glands", cat: "glands", img: "cable-glands-pa6", tag: "IP68 · PA6", ip: "IP68", temp: [-30, 80],
-      desc: "Polyamide 6 cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
+      id: "cable-glands-brass", name: "Cable Glands Brass", cat: "glands", img: "cable-glands-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
+      desc: "Nickel-plated brass cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Polyamide PA6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +80°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
       tables: [
         t("Dimension & Packaging (PG)", "CODE|Thread|Type|Cable Range", `
 MGBPG07|PG7|2.00 - 6.50
@@ -48,10 +48,10 @@ MGBM063|M63×1.5|36.00 - 48.00`),
       ],
     },
     {
-      id: "lock-nuts-pa6", name: "Lock Nuts", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · PA6", ip: "IP68", temp: [-30, 80],
-      desc: "Polyamide 6 lock nuts for securing cable glands. Available in PG and Metric thread types.",
+      id: "lock-nuts-brass", name: "Lock Nuts Brass", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
+      desc: "Nickel-plated brass lock nuts for securing cable glands. Available in PG and Metric thread types.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Polyamide PA6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +80°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
       tables: [
         t("Dimension & Packaging (Metric)", "CODE|Thread|Type|Height|Hex", `
 MLNBM12|M12×1.5|2.8|15
