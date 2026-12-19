@@ -1,5 +1,5 @@
 /* MORSA product data — combined from 00-MORSA_All Product Data Sheet.pdf and other products.pdf */
-/* Source: 00-MORSA_All Product Data Sheet.pdf (new products, listed first) + other products.pdf (existing Panel Accessories) */
+/* Source: 00-MORSA_All Product Data Sheet.pdf (new products, listed first, in PDF order) + other products.pdf (existing Panel Accessories) */
 (function () {
   // t(title, "col|col", "row|row\nrow|row") -> table object
   const t = (title, head, body) => ({
@@ -18,65 +18,36 @@
   ];
 
   const PRODUCTS = [
-    /* ---------------- CABLE GLANDS & PLUGS (from All Product Data Sheet) ---------------- */
+    /* ---------------- CONDUIT FITTINGS (from All Product Data Sheet - Page 6) ---------------- */
     {
-      id: "cable-glands-brass", name: "Cable Glands Brass", cat: "glands", img: "cable-glands-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
-      desc: "Nickel-plated brass cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
+      id: "conduit-elbow-pvc", name: "Conduit 90 Degree Elbow PVC", cat: "fittings", img: "conduit-elbow-pvc", tag: "IP68 · PA6 Elbow", ip: "IP68", temp: [-30, 100],
+      desc: "Polyamide 6 conduit 90° elbow fittings for tight right-angle conduit entries with IP68 protection, easy assembly and handling.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "90° Elbow"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
       tables: [
-        t("Dimension & Packaging (PG)", "CODE|Thread|Type|Cable Range", `
-MGBPG07|PG7|2.00 - 6.50
-MGBPG09|PG9|3.00 - 8.00
-MGBPG11|PG11|4.00 - 10.00
-MGBPG13|PG13.5|5.00 - 12.00
-MGBPG16|PG16|8.00 - 14.00
-MGBPG21|PG21|11.00 - 18.00
-MGBPG29|PG29|16.00 - 25.00
-MGBPG36|PG36|22.00 - 32.00
-MGBPG42|PG42|28.00 - 38.00
-MGBPG48|PG48|34.00 - 44.00`),
-        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|Cable Range", `
-MGBM012|M12×1.5|2.00 - 6.50
-MGBM016|M16×1.5|3.00 - 8.00
-MGBM020|M20×1.5|5.00 - 12.00
-MGBM025|M25×1.5|9.00 - 16.00
-MGBM032|M32×1.5|12.00 - 21.00
-MGBM040|M40×1.5|18.00 - 28.00
-MGBM050|M50×1.5|26.00 - 36.00
-MGBM063|M63×1.5|36.00 - 48.00`),
-      ],
-    },
-    {
-      id: "lock-nuts-brass", name: "Lock Nuts Brass", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
-      desc: "Nickel-plated brass lock nuts for securing cable glands. Available in PG and Metric thread types.",
-      features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
-      tables: [
-        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|Height|Hex", `
-MLNBM12|M12×1.5|2.8|15
-MLNBM16|M16×1.5|2.8|19
-MLNBM20|M20×1.5|3|24
-MLNBM25|M25×1.5|3.5|30
-MLNBM32|M32×1.5|4|36
-MLNBM40|M40×1.5|5|46
-MLNBM50|M50×1.5|5|60
-MLNBM63|M63×1.5|6|70`),
-        t("Dimension & Packaging (PG)", "CODE|Thread|Type|Height|Hex", `
-MLNBPG07|PG7|2.8|15
-MLNBPG09|PG9|2.8|18
-MLNBPG11|PG11|3|21
-MLNBPG13|PG13.5|3|23
-MLNBPG16|PG16|3|26
-MLNBPG21|PG21|3.5|32
-MLNBPG29|PG29|4|41
-MLNBPG36|PG36|5|51
-MLNBPG42|PG42|5|65
-MLNBPG48|PG48|5.5|69`),
+        t("Dimension & Packaging (PG)", "CODE|Thread|Type|For Tube|Thread|Length", `
+MELPG07|PG7|10|11
+MELPG09|PG9|13|11
+MELPG11|PG11|15.8|11
+MELPG13|PG13.5|18.4|11
+MELPG16|PG16|21.2|13
+MELPG21|PG21|28.4|16
+MELPG29|PG29|34.5|16
+MELPG36|PG36|42.5|16
+MELPG48|PG48|54.5|16`),
+        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|For Tube|Thread|Length", `
+MELM012|M12×1.5|10|11
+MELM016|M16×1.5|13|11
+MELM116|M16×1.5|15.8|11
+MELM020|M20×1.5|18.4|11
+MELM120|M20×1.5|21.2|13
+MELM025|M25×1.5|28.4|16
+MELM032|M32×1.5|34.5|16
+MELM050|M50×1.5|54.5|16`),
       ],
     },
 
-    /* ---------------- FLEXIBLE CONDUIT (from All Product Data Sheet) ---------------- */
+    /* ---------------- FLEXIBLE CONDUIT (from All Product Data Sheet - Page 8) ---------------- */
     {
       id: "conduit-flexible-pipes", name: "Conduit Flexible Pipes", cat: "conduit", img: "conduit-flexible-pipes", tag: "PA6 · IP68", ip: "IP68", temp: [-30, 100],
       desc: "Polyamide 6 flexible conduit pipes for protecting and routing cables. IP68 rated with easy assembly and handling.",
@@ -113,6 +84,8 @@ MCPA 36BS|PG36|36|42.5|25
 MCPA 48BS|PG48|48.3|54.5|25`),
       ],
     },
+
+    /* ---------------- FLEXIBLE CONDUIT (from All Product Data Sheet - Page 9) ---------------- */
     {
       id: "conduit-gi-pvc", name: "Galvanized PVC Coated Conduit Pipes", cat: "conduit", img: "conduit-gi-pvc", tag: "PVC Coated · -10°C to +80°C", temp: [-10, 80],
       desc: "Galvanized steel conduit pipes with anti-UV PVC coating. Smooth inner surface, good bending radius and resistance to moisture and oil.",
@@ -142,34 +115,7 @@ MGCP150|6″|150|165|550|10`),
       ],
     },
 
-    /* ---------------- CONDUIT FITTINGS (from All Product Data Sheet) ---------------- */
-    {
-      id: "conduit-elbow-pvc", name: "Conduit 90 Degree Elbow PVC", cat: "fittings", img: "conduit-elbow-pvc", tag: "IP68 · PA6 Elbow", ip: "IP68", temp: [-30, 100],
-      desc: "Polyamide 6 conduit 90° elbow fittings for tight right-angle conduit entries with IP68 protection, easy assembly and handling.",
-      features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "90° Elbow"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
-      tables: [
-        t("Dimension & Packaging (PG)", "CODE|Thread|Type|For Tube|Thread|Length", `
-MELPG07|PG7|10|11
-MELPG09|PG9|13|11
-MELPG11|PG11|15.8|11
-MELPG13|PG13.5|18.4|11
-MELPG16|PG16|21.2|13
-MELPG21|PG21|28.4|16
-MELPG29|PG29|34.5|16
-MELPG36|PG36|42.5|16
-MELPG48|PG48|54.5|16`),
-        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|For Tube|Thread|Length", `
-MELM012|M12×1.5|10|11
-MELM016|M16×1.5|13|11
-MELM116|M16×1.5|15.8|11
-MELM020|M20×1.5|18.4|11
-MELM120|M20×1.5|21.2|13
-MELM025|M25×1.5|28.4|16
-MELM032|M32×1.5|34.5|16
-MELM050|M50×1.5|54.5|16`),
-      ],
-    },
+    /* ---------------- CONDUIT FITTINGS (from All Product Data Sheet - Page 10) ---------------- */
     {
       id: "conduit-gland-zinc", name: "Conduit Gland Zinc Alloy", cat: "fittings", img: "conduit-gland-zinc", tag: "Zinc Alloy · PG / Metric", temp: [-40, 100],
       desc: "Zinc alloy conduit glands for connecting flexible conduits. Made of high-quality thickened zinc alloy with chemigums and iron sheet components.",
@@ -187,6 +133,66 @@ MELM050|M50×1.5|54.5|16`),
 1-1/4″|Ø32|PG29|M42×2.0 / M48×2.0|42.1|15|30
 1-1/2″|Ø38 (40)|PG36 / PG42|M48×2.0 / M60×2.0|47.8|16|32
 2″|Ø51 (50)|PG48|M60×2.0 / M72×2.0|59|16|34`),
+      ],
+    },
+
+    /* ---------------- CABLE GLANDS & PLUGS (from All Product Data Sheet - Page 11) ---------------- */
+    {
+      id: "cable-glands-brass", name: "Cable Glands Brass", cat: "glands", img: "cable-glands-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
+      desc: "Nickel-plated brass cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
+      features: [...BASE, "Easy to Assemble", "Easy to Handling"],
+      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      tables: [
+        t("Dimension & Packaging (PG)", "CODE|Thread|Type|Cable Range", `
+MGBPG07|PG7|2.00 - 6.50
+MGBPG09|PG9|3.00 - 8.00
+MGBPG11|PG11|4.00 - 10.00
+MGBPG13|PG13.5|5.00 - 12.00
+MGBPG16|PG16|8.00 - 14.00
+MGBPG21|PG21|11.00 - 18.00
+MGBPG29|PG29|16.00 - 25.00
+MGBPG36|PG36|22.00 - 32.00
+MGBPG42|PG42|28.00 - 38.00
+MGBPG48|PG48|34.00 - 44.00`),
+        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|Cable Range", `
+MGBM012|M12×1.5|2.00 - 6.50
+MGBM016|M16×1.5|3.00 - 8.00
+MGBM020|M20×1.5|5.00 - 12.00
+MGBM025|M25×1.5|9.00 - 16.00
+MGBM032|M32×1.5|12.00 - 21.00
+MGBM040|M40×1.5|18.00 - 28.00
+MGBM050|M50×1.5|26.00 - 36.00
+MGBM063|M63×1.5|36.00 - 48.00`),
+      ],
+    },
+
+    /* ---------------- CABLE GLANDS & PLUGS (from All Product Data Sheet - Page 12) ---------------- */
+    {
+      id: "lock-nuts-brass", name: "Lock Nuts Brass", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
+      desc: "Nickel-plated brass lock nuts for securing cable glands. Available in PG and Metric thread types.",
+      features: [...BASE, "Easy to Assemble", "Easy to Handling"],
+      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      tables: [
+        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|Height|Hex", `
+MLNBM12|M12×1.5|2.8|15
+MLNBM16|M16×1.5|2.8|19
+MLNBM20|M20×1.5|3|24
+MLNBM25|M25×1.5|3.5|30
+MLNBM32|M32×1.5|4|36
+MLNBM40|M40×1.5|5|46
+MLNBM50|M50×1.5|5|60
+MLNBM63|M63×1.5|6|70`),
+        t("Dimension & Packaging (PG)", "CODE|Thread|Type|Height|Hex", `
+MLNBPG07|PG7|2.8|15
+MLNBPG09|PG9|2.8|18
+MLNBPG11|PG11|3|21
+MLNBPG13|PG13.5|3|23
+MLNBPG16|PG16|3|26
+MLNBPG21|PG21|3.5|32
+MLNBPG29|PG29|4|41
+MLNBPG36|PG36|5|51
+MLNBPG42|PG42|5|65
+MLNBPG48|PG48|5.5|69`),
       ],
     },
 
