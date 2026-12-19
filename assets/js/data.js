@@ -20,7 +20,7 @@
   const PRODUCTS = [
     /* ---------------- CABLE GLANDS & PLUGS (from All Product Data Sheet) ---------------- */
     {
-      id: "cable-glands-pa6", name: "Cable Glands", cat: "glands", img: "pa-gland", tag: "IP68 · PA6", ip: "IP68", temp: [-30, 80],
+      id: "cable-glands-pa6", name: "Cable Glands", cat: "glands", img: "cable-glands-pa6", tag: "IP68 · PA6", ip: "IP68", temp: [-30, 80],
       desc: "Polyamide 6 cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide PA6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +80°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
@@ -48,7 +48,7 @@ MGBM063|M63×1.5|36.00 - 48.00`),
       ],
     },
     {
-      id: "lock-nuts-pa6", name: "Lock Nuts", cat: "glands", img: "pa-locknut", tag: "IP68 · PA6", ip: "IP68", temp: [-30, 80],
+      id: "lock-nuts-pa6", name: "Lock Nuts", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · PA6", ip: "IP68", temp: [-30, 80],
       desc: "Polyamide 6 lock nuts for securing cable glands. Available in PG and Metric thread types.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide PA6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +80°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
@@ -78,7 +78,7 @@ MLNBPG48|PG48|5.5|69`),
 
     /* ---------------- FLEXIBLE CONDUIT (from All Product Data Sheet) ---------------- */
     {
-      id: "conduit-flexible-pipes", name: "Conduit Flexible Pipes", cat: "conduit", img: "pa6-conduit", tag: "PA6 · IP68", ip: "IP68", temp: [-30, 100],
+      id: "conduit-flexible-pipes", name: "Conduit Flexible Pipes", cat: "conduit", img: "conduit-flexible-pipes", tag: "PA6 · IP68", ip: "IP68", temp: [-30, 100],
       desc: "Polyamide 6 flexible conduit pipes for protecting and routing cables. IP68 rated with easy assembly and handling.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
@@ -96,7 +96,7 @@ MCPA 48B|PG48|48.3|54.5|25`),
       ],
     },
     {
-      id: "conduit-slitted-pipes", name: "Slitted Conduit Flexible Pipes", cat: "conduit", img: "slit-conduit", tag: "PA6 · Slitted", ip: "IP68", temp: [-30, 100],
+      id: "conduit-slitted-pipes", name: "Slitted Conduit Flexible Pipes", cat: "conduit", img: "conduit-slitted-pipes", tag: "PA6 · Slitted", ip: "IP68", temp: [-30, 100],
       desc: "Slitted polyamide 6 flexible conduit pipes — split along the length for easy cable insertion without disconnecting. IP68 rated.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "Slitted / Split"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
@@ -114,7 +114,7 @@ MCPA 48BS|PG48|48.3|54.5|25`),
       ],
     },
     {
-      id: "conduit-gi-pvc", name: "Galvanized PVC Coated Conduit Pipes", cat: "conduit", img: "gi-pvc-conduit", tag: "PVC Coated · -10°C to +80°C", temp: [-10, 80],
+      id: "conduit-gi-pvc", name: "Galvanized PVC Coated Conduit Pipes", cat: "conduit", img: "conduit-gi-pvc", tag: "PVC Coated · -10°C to +80°C", temp: [-10, 80],
       desc: "Galvanized steel conduit pipes with anti-UV PVC coating. Smooth inner surface, good bending radius and resistance to moisture and oil.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Galvanized Steel With PVC Coating"], ["Operation Temperature", "-10°C to +80°C"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
@@ -144,7 +144,7 @@ MGCP150|6″|150|165|550|10`),
 
     /* ---------------- CONDUIT FITTINGS (from All Product Data Sheet) ---------------- */
     {
-      id: "conduit-elbow-pvc", name: "Conduit 90 Degree Elbow PVC", cat: "fittings", img: "elbow-fitting", tag: "IP68 · PA6 Elbow", ip: "IP68", temp: [-30, 100],
+      id: "conduit-elbow-pvc", name: "Conduit 90 Degree Elbow PVC", cat: "fittings", img: "conduit-elbow-pvc", tag: "IP68 · PA6 Elbow", ip: "IP68", temp: [-30, 100],
       desc: "Polyamide 6 conduit 90° elbow fittings for tight right-angle conduit entries with IP68 protection, easy assembly and handling.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "90° Elbow"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
@@ -171,7 +171,7 @@ MELM050|M50×1.5|54.5|16`),
       ],
     },
     {
-      id: "conduit-gland-zinc", name: "Conduit Gland Zinc Alloy", cat: "fittings", img: "lt-connector", tag: "Zinc Alloy · PG / Metric", temp: [-40, 100],
+      id: "conduit-gland-zinc", name: "Conduit Gland Zinc Alloy", cat: "fittings", img: "conduit-gland-zinc", tag: "Zinc Alloy · PG / Metric", temp: [-40, 100],
       desc: "Zinc alloy conduit glands for connecting flexible conduits. Made of high-quality thickened zinc alloy with chemigums and iron sheet components.",
       features: [...BASE],
       specs: [["Material", "Zinc Alloy (A.C and F) / Chemigum (B.E) / Iron Sheet (D)"], ["Operation Temperature", "-40°C to +100°C"], ["Thread Types", "PG & Metric"]],

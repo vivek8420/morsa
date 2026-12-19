@@ -4,7 +4,8 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const img = (name) => `assets/img/${name}.${name === "spiral-diagram" ? "jpg" : "png"}`;
+  const JPG_IMGS = new Set(["spiral-diagram", "cable-glands-pa6", "lock-nuts-pa6", "conduit-flexible-pipes", "conduit-slitted-pipes", "conduit-gi-pvc", "conduit-elbow-pvc", "conduit-gland-zinc"]);
+  const img = (name) => `assets/img/${name}.${JPG_IMGS.has(name) ? "jpg" : "png"}`;
   const byId = Object.fromEntries(PRODUCTS.map((p) => [p.id, p]));
   const catName = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.name]));
   const num = (s) => { const m = String(s).match(/-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : NaN; };
