@@ -313,7 +313,7 @@
     grid.innerHTML = res.map(({ p, hit }, i) => {
       const variants = p.tables.reduce((a, t) => a + t.rows.length, 0);
       return `<article class="card" data-id="${p.id}" ${hit ? `data-hit="${hit.ti},${hit.ri}"` : ""} style="animation-delay:${Math.min(i, 12) * 40}ms" tabindex="0">
-        <div class="card__media"><span class="card__tag">${esc(p.tag)}</span><img loading="lazy" src="${img(p.img)}" alt="${esc(p.name)}" class="${p.range ? "crop" : ""}" /></div>
+        <div class="card__media"><img loading="lazy" src="${img(p.img)}" alt="${esc(p.name)}" class="${p.range ? "crop" : ""}" /></div>
         <div class="card__body">
           <span class="card__cat">${esc(catName[p.cat])}</span>
           <h3 class="card__title">${hl(p.name, query)}</h3>
@@ -359,7 +359,7 @@
         <p class="pd__hint">Hover image to zoom · ← → to browse products</p>
       </div>
       <div class="pd__info">
-        <p class="eyebrow">${esc(catName[p.cat])} · ${esc(p.tag)}</p>
+        <p class="eyebrow">${esc(catName[p.cat])}</p>
         <h2 id="modalTitle">${esc(p.name)}</h2>
         <p>${esc(p.desc)}</p>
         ${p.features.length ? `<div class="pd__features">${p.features.map((f) => `<span>${esc(f)}</span>`).join("")}</div>` : ""}
