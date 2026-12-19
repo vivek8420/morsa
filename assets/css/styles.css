@@ -163,6 +163,7 @@ input, textarea { font: inherit; }
 .card__desc { color: var(--muted); font-size: 0.85rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .card__foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 0.8rem; }
 .card__meta { font-family: var(--font-mono); font-size: 0.7rem; color: var(--muted); }
+.specs-summary { font-size: 0.65rem; color: var(--muted); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .card__add { width: 36px; height: 36px; border-radius: 50%; background: var(--bg-alt); display: grid; place-items: center; font-size: 1.2rem; transition: background 0.2s, transform 0.2s, color 0.2s; }
 .card__add:hover { background: var(--sky); transform: rotate(90deg); }
 .card__add.is-in { background: var(--navy-800); color: var(--sky); }

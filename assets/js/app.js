@@ -317,7 +317,7 @@
         <div class="card__body">
           <span class="card__cat">${esc(catName[p.cat])}</span>
           <h3 class="card__title">${hl(p.name, query)}</h3>
-          ${p.specs.length ? `<dl class="specs-list">${p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
+          ${p.specs.length ? `<p class="specs-summary">${p.specs.map(([k, v]) => `${k}: ${v}`).join(" | ")}</p>` : ""}
           <div class="card__foot">
             <button class="card__add" data-id="${p.id}" aria-label="Add ${esc(p.name)} to enquiry">+</button>
           </div>
@@ -360,7 +360,7 @@
       <div class="pd__info">
         <p class="eyebrow">${esc(catName[p.cat])}</p>
         <h2 id="modalTitle">${esc(p.name)}</h2>
-        ${p.specs.length ? `<dl class="specs-list">${p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
+        ${p.specs.length ? `<p class="specs-summary">${p.specs.map(([k, v]) => `${k}: ${v}`).join(" | ")}</p>` : ""}
         <div class="pd__actions">
           <button class="btn btn--primary" id="pdAdd">+ Add to enquiry</button>
           <a class="btn btn--ghost" href="https://wa.me/${COMPANY.phoneRaw}?text=${encodeURIComponent(`Hello MORSA, I'd like a quote / datasheet for: ${p.name}`)}" target="_blank" rel="noopener">Ask on WhatsApp</a>
