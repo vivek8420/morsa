@@ -317,6 +317,7 @@
         <div class="card__body">
           <span class="card__cat">${esc(catName[p.cat])}</span>
           <h3 class="card__title">${hl(p.name, query)}</h3>
+          ${p.specs.length ? `<table class="card__specs">${p.specs.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>` : ""}
           <div class="card__foot">
             <button class="card__add" data-id="${p.id}" aria-label="Add ${esc(p.name)} to enquiry">+</button>
           </div>
@@ -359,6 +360,7 @@
       <div class="pd__info">
         <p class="eyebrow">${esc(catName[p.cat])}</p>
         <h2 id="modalTitle">${esc(p.name)}</h2>
+        ${p.specs.length ? `<table class="spec">${p.specs.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>` : ""}
         <div class="pd__actions">
           <button class="btn btn--primary" id="pdAdd">+ Add to enquiry</button>
           <a class="btn btn--ghost" href="https://wa.me/${COMPANY.phoneRaw}?text=${encodeURIComponent(`Hello MORSA, I'd like a quote / datasheet for: ${p.name}`)}" target="_blank" rel="noopener">Ask on WhatsApp</a>
