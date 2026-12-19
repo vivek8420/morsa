@@ -4,7 +4,7 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const JPG_IMGS = new Set(["spiral-diagram", "cable-glands-pa6", "cable-glands", "cable-glands-brass", "lock-nuts-pa6", "lock-nuts", "lock-nuts-brass", "conduit-flexible-pipes", "conduit-slitted-pipes", "conduit-gi-pvc", "conduit-elbow-pvc", "conduit-gland-zinc", "power-socket"]);
+  const JPG_IMGS = new Set(["spiral-diagram", "cable-glands-pa6", "conduit-glands-pa6", "cable-glands", "cable-glands-brass", "lock-nuts-pa6", "lock-nuts", "lock-nuts-brass", "conduit-flexible-pipes", "conduit-slitted-pipes", "conduit-gi-pvc", "conduit-elbow-pvc", "conduit-gland-zinc", "power-socket"]);
   const img = (name) => `assets/img/${name}.${JPG_IMGS.has(name) ? "jpg" : "png"}`;
   const byId = Object.fromEntries(PRODUCTS.map((p) => [p.id, p]));
   const catName = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.name]));
