@@ -141,8 +141,7 @@
       `<span><b>◆</b>PG29</span>`,
       `<span><b>◆</b>PG36</span>`,
       `<span><b>●</b>POLYAMIDE 6</span>`,
-      `<span><b>◆</b>PG48</span>`,
-      `<span>CABLE GLAND – LOCK NUTS – CONDUIT FITTINGS – FLEXIBLE PIPE – ISO 9001:2005 – CE APPROVAL – ROHS COMPLIANT – PG THREAD –METRIC THREAD – POLYMIDE 6 – MADE IN INDIA</span>`
+      `<span><b>◆</b>PG48</span>`
     ];
     $("#marquee").innerHTML = items.join("") + items.join("");
   })();
