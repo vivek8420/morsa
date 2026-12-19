@@ -27,7 +27,7 @@
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
       tables: [
-        t("Dimension & Packaging (PG)", "CODE|Thread|Type|Cable Range", `
+        t("Dimension & Packaging (PG)", "Code|Thread Type|Cable Range|Ø A|Ø B|Ø C|L1|L2 Min|L2 Max|Hex D", `
 MG07011|PG7|3.00–6.50|12.4|8.25|8|7.85|20|25|15
 MG09012|PG9|4.00–8.00|15|10.2|8.2|8.5|21.5|27|18.9
 MG11007|PG11|5.00–10.00|18.4|13.4|10.5|8.5|26.5|30.5|21.9
@@ -37,7 +37,7 @@ MG21008|PG21|13.00–18.00|28|22.5|18.1|11.2|30|35|32.8
 MG29009|PG29|18.00–25.00|37.1|30.7|26.3|10.5|35|40|42.3
 MG36010|PG36|22.00–32.00|46.9|41.3|33.2|13.2|43|50|54.2
 MG48013|PG48|37.00–44.00|58.7|52.5|44.8|15|52|65|70`),
-        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|Cable Range", `
+        t("Dimension & Packaging (Metric)", "Code|Thread Type|Cable Range|Ø A|Ø B|Ø C|L1|L2 Min|L2 Max|Hex D", `
 MG12001|M12×1.5|3.00–6.50|11.85|7.45|7.85|7.85|20|25|15
 MG20003|M20×1.5|6.00–12.00|19.5|14.65|12.5|10.85|25.8|31.5|24
 MG32004|M32×1.5|18.00–25.00|31.9|26.5|26|16.15|35.7|40.5|41.9
@@ -53,7 +53,7 @@ MG50006|M50×1.5|30.00–38.00|50|43|38.5|14.5|41.5|49.25|58.4`),
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
       tables: [
-        t("Dimension & Packaging (PG)", "CODE|Thread|Ø A|Ø B|L1|Hex C", `
+        t("Dimension & Packaging (PG)", "Code|Thread Type|Ø A|Ø B|L1|Hex C", `
 MN0715|PG7|11.5|21|5.2|19.2
 MN09016|PG9|14.5|24.1|4.85|22.4
 MN11008|PG11|17.7|26|5|23.9
@@ -63,7 +63,7 @@ MN21011|PG21|27.25|38.9|7|35.4
 MN29012|PG29|36.1|50.4|7.8|46
 MN36013|PG36|46|66|7.8|59.7
 MN48014|PG48|58.2|78|8|70`),
-        t("Dimension & Packaging (Metric)", "CODE|Thread|Ø A|Ø B|L1|Hex C", `
+        t("Dimension & Packaging (Metric)", "Code|Thread Type|Ø A|Ø B|L1|Hex C", `
 MN12001|M12×1.5|10.6|19.7|5.1|18.15
 MN16002|M16×1.5|14.5|24.1|5|21.95
 MN20003|M20×1.5|19|28.8|6|26
@@ -228,7 +228,7 @@ MGCP150|6″|150|165|550|10`),
 
     /* ---------------- CABLE GLANDS – BRASS (from All Product Data Sheet - Page 11) ---------------- */
     {
-      id: "cable-glands-brass", name: "Cable Glands – Brass", cat: "glands", img: "cable-glands-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
+      id: "cable-glands-brass", name: "Cable Glands – Brass", cat: "glands", img: "cable-glands-brass", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated brass cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
