@@ -317,7 +317,7 @@
         <div class="card__body">
           <span class="card__cat">${esc(catName[p.cat])}</span>
           <h3 class="card__title">${hl(p.name, query)}</h3>
-          ${p.specs.length ? `<table class="card__specs">${p.specs.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>` : ""}
+          ${p.specs.length ? `<dl class="specs-list">${p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
           <div class="card__foot">
             <button class="card__add" data-id="${p.id}" aria-label="Add ${esc(p.name)} to enquiry">+</button>
           </div>
@@ -346,7 +346,7 @@
     lastFocus = lastFocus || document.activeElement;
     const gallery = p.gallery || [p.img];
     const tabs = [];
-    if (p.specs.length) tabs.push({ label: "Specifications", html: `<table class="spec">${p.specs.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>` });
+    if (p.specs.length) tabs.push({ label: "Specifications", html: `<dl class="specs-list">${p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` });
     p.tables.forEach((t, ti) => tabs.push({ label: t.title.replace("Dimension & Packaging", "Sizes"), html: tableHTML(t, ti) }));
     if (id === "spiral-gland") tabs.push({ label: "How it works", html: `<img src="${img("spiral-diagram")}" alt="Spiral strain relief diagram" style="max-width:320px;margin:0 auto;border-radius:12px" />` });
     const activeTab = hit ? hit[0] + (p.specs.length ? 1 : 0) : 0;
@@ -360,7 +360,7 @@
       <div class="pd__info">
         <p class="eyebrow">${esc(catName[p.cat])}</p>
         <h2 id="modalTitle">${esc(p.name)}</h2>
-        ${p.specs.length ? `<table class="spec">${p.specs.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>` : ""}
+        ${p.specs.length ? `<dl class="specs-list">${p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
         <div class="pd__actions">
           <button class="btn btn--primary" id="pdAdd">+ Add to enquiry</button>
           <a class="btn btn--ghost" href="https://wa.me/${COMPANY.phoneRaw}?text=${encodeURIComponent(`Hello MORSA, I'd like a quote / datasheet for: ${p.name}`)}" target="_blank" rel="noopener">Ask on WhatsApp</a>

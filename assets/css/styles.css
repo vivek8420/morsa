@@ -211,6 +211,9 @@ mark { background: rgba(245, 165, 36, 0.35); color: inherit; border-radius: 3px;
 .spec td { padding: 0.6rem 0.2rem; border-bottom: 1px dashed var(--line); vertical-align: top; }
 .spec td:first-child { color: var(--muted); width: 40%; }
 .spec td:last-child { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600; }
+.specs-list { margin: 1rem 0; }
+.specs-list dt { font-family: var(--font-mono); font-size: 0.85rem; color: var(--muted); font-weight: 600; margin-right: 1rem; white-space: nowrap; }
+.specs-list dd { font-size: 0.85rem; line-height: 1.4; }
 .dt__tools { display: flex; gap: 0.6rem; align-items: center; margin-bottom: 0.7rem; flex-wrap: wrap; }
 .dt__filter { flex: 1; min-width: 160px; border: 1px solid var(--line); border-radius: 8px; padding: 0.45rem 0.7rem; font-size: 0.85rem; outline: 0; }
 .dt__filter:focus { border-color: var(--sky); }
