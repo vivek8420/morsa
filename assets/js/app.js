@@ -136,10 +136,15 @@
 
   /* ---------------- marquee ---------------- */
   (function marquee() {
-    const sizes = ["PG7", "PG9", "PG11", "PG13.5", "PG16", "PG21", "PG29", "PG36", "PG48", "M12×1.5", "M16×1.5", "M20×1.5", "M25×1.5", "M32×1.5", "M40×1.5", "M50×1.5"];
-    const extras = ["IP68 SEALED", "POLYAMIDE 6", "MADE IN RAJKOT", "ROHS COMPLIANT", "HALOGEN FREE", "UV RESISTANT"];
-    const items = sizes.map((s, i) => `<span><b>◆</b>${s}${i % 4 === 3 ? ` &nbsp; <b>●</b>${extras[(i / 4) | 0]}` : ""}</span>`).join("");
-    $("#marquee").innerHTML = items + items;
+    const items = [
+      `<span><b>◆</b>PG21</span>`,
+      `<span><b>◆</b>PG29</span>`,
+      `<span><b>◆</b>PG36</span>`,
+      `<span><b>●</b>POLYAMIDE 6</span>`,
+      `<span><b>◆</b>PG48</span>`,
+      `<span>CABLE GLAND – LOCK NUTS – CONDUIT FITTINGS – FLEXIBLE PIPE – ISO 9001:2005 – CE APPROVAL – ROHS COMPLIANT – PG THREAD –METRIC THREAD – POLYMIDE 6 – MADE IN INDIA</span>`
+    ];
+    $("#marquee").innerHTML = items.join("") + items.join("");
   })();
 
   /* ---------------- reveal + counters ---------------- */
