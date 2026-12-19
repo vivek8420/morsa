@@ -25,7 +25,7 @@
       id: "cable-glands-nylon", name: "Cable Glands – Nylon", cat: "glands", img: "cable-glands-pa6", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated polyamide 6 cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
       tables: [
         t("Dimension & Packaging (PG)", "Code|Thread Type|Cable Range|Ø A|Ø B|Ø C|L1|L2 Min|L2 Max|Hex D", `
 MG07011|PG7|3.00–6.50|12.4|8.25|8|7.85|20|25|15
@@ -51,7 +51,7 @@ MG50006|M50×1.5|30.00–38.00|50|43|38.5|14.5|41.5|49.25|58.4`),
       id: "lock-nuts-nylon", name: "Lock Nuts – Nylon", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated polyamide 6 lock nuts for securing cable glands. Available in PG and Metric thread types.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
       tables: [
         t("Dimension & Packaging (PG)", "Code|Thread Type|Ø A|Ø B|L1|Hex C", `
 MN0715|PG7|11.5|21|5.2|19.2
@@ -100,7 +100,7 @@ MN50007|M50×1.5|49|66|7.8|59.9`),
       id: "conduit-elbow-pvc", name: "Conduit 90 Degree Elbow PVC", cat: "fittings", img: "conduit-elbow-pvc", tag: "IP68 · PA6 Elbow", ip: "IP68", temp: [-30, 100],
       desc: "Polyamide 6 conduit 90° elbow fittings for tight right-angle conduit entries with IP68 protection, easy assembly and handling.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "90° Elbow"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "90° Elbow"], []],
       tables: [
         t("Dimension & Packaging (PG)", "CODE|Thread|Type|For Tube|Thread|Length", `
 MELPG07|PG7|10|11
@@ -129,7 +129,7 @@ MELM050|M50×1.5|54.5|16`),
       id: "mounting-bracket", name: "Mounting Bracket", cat: "fittings", img: "mounting-bracket", tag: "Mounting bracket", ip: "IP68", temp: [-30, 100],
       desc: "Polyamide 6 mounting bracket for securing conduit and enclosure components. Fixed mounting points with IP68 sealing.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "Mounting Bracket"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "Mounting Bracket"], []],
       tables: [
         t("Dimension & Packaging", "Code|Bracket Type|Width|Height|Mounting|Mtr", `
 MB100|Single|50|80|2×Ø6.5|100
@@ -231,7 +231,7 @@ MGCP150|6″|150|165|550|10`),
       id: "cable-glands-brass", name: "Cable Glands – Brass", cat: "glands", img: "cable-glands-brass", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated brass cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
       tables: [
         t("Dimension & Packaging (PG)", "CODE|Thread|Type|Cable Range", `
 MG07011|PG7|3.00–6.50|12.4|8.25|8|7.85|20|25|15
@@ -257,7 +257,7 @@ MG50006|M50×1.5|30.00–38.00|50|43|38.5|14.5|41.5|49.25|58.4`),
       id: "lock-nuts-brass", name: "Lock Nuts – Brass", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated brass lock nuts for securing cable glands. Available in PG and Metric thread types.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
-      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], ["Benefits", "Easy to Assemble · Easy to Handling"]],
+      specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
       tables: [
         t("Dimension & Packaging (PG)", "CODE|Thread|Ø A|Ø B|L1|Hex C", `
 MN0715|PG7|11.5|21|5.2|19.2
