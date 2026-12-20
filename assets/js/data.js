@@ -287,11 +287,6 @@ MN50007|M50×1.5|49|66|7.8|59.9`),
       specs: [], features: [], tables: [],
     },
     {
-      id: "metal-brass-cable-glands", name: "Metal & Brass Cable Glands", cat: "panel", img: "metal-glands-range", tag: "Panel accessory",
-      desc: "Nickel-plated brass & metal-body glands for EMI shielding and high mechanical strength applications.",
-      specs: [], features: [], tables: [],
-    },
-    {
       id: "spiral-cable-glands", name: "Spiral Cable Glands", cat: "panel", img: "spiral-glands-range", tag: "Panel accessory",
       desc: "Flexible spiral strain-relief entry for cables under repeated bend or vibration.",
       specs: [], features: [], tables: [],
