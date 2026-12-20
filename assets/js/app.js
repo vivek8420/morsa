@@ -137,11 +137,17 @@
   /* ---------------- marquee ---------------- */
   (function marquee() {
     const items = [
-      `<span><b>◆</b>PG21</span>`,
-      `<span><b>◆</b>PG29</span>`,
-      `<span><b>◆</b>PG36</span>`,
-      `<span><b>●</b>POLYAMIDE 6</span>`,
-      `<span><b>◆</b>PG48</span>`
+      `<span><b>◆</b>CABLE GLAND</span>`,
+      `<span><b>◆</b>LOCK NUTS</span>`,
+      `<span><b>◆</b>CONDUIT FITTINGS</span>`,
+      `<span><b>◆</b>FLEXIBLE PIPE</span>`,
+      `<span><b>◆</b>ISO 9001:2005</span>`,
+      `<span><b>◆</b>CE APPROVAL</span>`,
+      `<span><b>◆</b>ROHS COMPLIANT</span>`,
+      `<span><b>◆</b>PG THREAD</span>`,
+      `<span><b>◆</b>METRIC THREAD</span>`,
+      `<span><b>◆</b>POLYMIDE 6</span>`,
+      `<span><b>◆</b>MADE IN INDIA</span>`
     ];
     $("#marquee").innerHTML = items.join("") + items.join("");
   })();
