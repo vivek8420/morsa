@@ -352,10 +352,9 @@
     lastFocus = lastFocus || document.activeElement;
     const gallery = p.gallery || [p.img];
     const tabs = [];
-    if (p.specs.length) tabs.push({ label: "Specifications", html: `<dl class="specs-list">${p.specs.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` });
     p.tables.forEach((t, ti) => tabs.push({ label: t.title.replace("Dimension & Packaging", "Sizes"), html: tableHTML(t, ti) }));
     if (id === "spiral-gland") tabs.push({ label: "How it works", html: `<img src="${img("spiral-diagram")}" alt="Spiral strain relief diagram" style="max-width:320px;margin:0 auto;border-radius:12px" />` });
-    const activeTab = hit ? hit[0] + (p.specs.length ? 1 : 0) : 0;
+    const activeTab = hit ? hit[0] : 0;
 
     $("#modalBody").innerHTML = `<div class="pd">
       <div class="pd__media">
