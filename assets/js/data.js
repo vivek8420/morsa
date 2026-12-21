@@ -81,17 +81,19 @@ MN50007|M50×1.5|49|66|7.8|59.9`),
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"]],
       tables: [
-        t("Dimension & Packaging", "Hose Size (inch)|Hose Size (mm)|PG Thread|Metric Thread|Thread OD|Thread Length|Joint Length", `
-3/16″|Ø6|PG7|M14×1.5|13.2|8|16
-1/4″|Ø8|PG9|M16×1.5|13.2|8|16
-5/16″|Ø10|PG9|M16×1.5|16.5|8|17
-3/8″|Ø12 (13)|PG11 / PG13.5|M16×1.5|16.5|8|18
-1/2″|Ø15 (16)|PG13.5 / PG16|M20×1.5 / M24×1.5|21.3|11|23
-3/4″|Ø20 (19)|PG21|M27×2.0 / M30×2.0|26.6|14|22
-1″|Ø25|PG29|M33×2.0 / M36×2.0|33.4|15|28
-1-1/4″|Ø32|PG29|M42×2.0 / M48×2.0|42.1|15|30
-1-1/2″|Ø38 (40)|PG36 / PG42|M48×2.0 / M60×2.0|47.8|16|32
-2″|Ø51 (50)|PG48|M60×2.0 / M72×2.0|59|16|34`),
+        t("Dimension & Packaging (PG)", "Code|Thread Type|For Tube|Ø A|Ø B|Ø C|Ø D|L1|L2|Hex F", `
+MC07010|PG7|10|12.4|8.9|13.9|22.3|13.5|26.5|20
+MC09011|PG9|10|15|11.2|13.9|22.3|14.8|26.5|20
+MC11005|PG11|10|18.4|13.8|13.9|22.3|13|26.5|20
+MC13006|PG13.5|16|20.3|15.8|22.2|29.6|13.7|29|27.3
+MC16007|PG16|16|22.3|18.8|22.2|29.6|14|29|27.3
+MC29008|PG29|28|37.3|31.6|37|46.5|15|40|43.3
+MC36009|PG36|36|47|42.5|44.5|52|14.8|39|49.5
+MC48004|PG48|48|58.8|52.5|55.4|67.7|21|50.7|63.5`),
+        t("Dimension & Packaging (Metric)", "Code|Thread Type|For Tube|Ø A|Ø B|Ø C|Ø D|L1|L2|Hex F", `
+MC20001|M20×1.5|10|20|15.6|13.9|22.3|13|26.5|20
+MC20002|M20×1.5|16|20|16|22.2|29.6|14|29|27.3
+MC25003|M25×1.5|16|25|21.3|22.2|29.6|14|29|27.3`),
       ],
     },
 
@@ -102,7 +104,7 @@ MN50007|M50×1.5|49|66|7.8|59.9`),
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "90° Elbow"], []],
       tables: [
-        t("Dimension & Packaging (PG)", "CODE|Thread|Type|For Tube|Thread|Length", `
+        t("Dimension & Packaging (PG)", "CODE|Thread Type|For Tube|Thread Length", `
 MELPG07|PG7|10|11
 MELPG09|PG9|13|11
 MELPG11|PG11|15.8|11
@@ -112,7 +114,7 @@ MELPG21|PG21|28.4|16
 MELPG29|PG29|34.5|16
 MELPG36|PG36|42.5|16
 MELPG48|PG48|54.5|16`),
-        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|For Tube|Thread|Length", `
+        t("Dimension & Packaging (Metric)", "CODE|Thread Type|For Tube|Thread Length", `
 MELM012|M12×1.5|10|11
 MELM016|M16×1.5|13|11
 MELM116|M16×1.5|15.8|11
@@ -131,10 +133,12 @@ MELM050|M50×1.5|54.5|16`),
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "Mounting Bracket"], []],
       tables: [
-        t("Dimension & Packaging", "Code|Bracket Type|Width|Height|Mounting|Mtr", `
-MB100|Single|50|80|2×Ø6.5|100
-MB200|Double|80|80|2×Ø6.5|50
-MB300|Triple|110|80|3×Ø6.5|50`),
+        t("Dimension & Packaging", "Code|Clip Size|For Tube|Ø A|Ø B|H1|H2|L3|L2|L1|C1", `
+MCL2805|PG9|10|13.2|5.15|21.7|25|23.2|15|10|-
+MCL1602|PG16|22|21.7|5.55|29|32.8|34.5|36|14.3|24.5
+MCL2803|PG28|28|32.9|6|41.5|48.2|55.4|37.1|14.5|25.3
+MCL2804|PG36|36|42.7|6.8|53.3|58.5|66.5|40|14.5|27.3
+MCL4801|PG48|48|53.7|6.8|66|73.3|85.1|41|13.85|26.7`),
       ],
     },
 
@@ -233,22 +237,26 @@ MGCP150|6″|150|165|550|10`),
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
       tables: [
-        t("Dimension & Packaging (PG)", "CODE|Thread|Type|Cable Range", `
-MG07011|PG7|3.00–6.50|12.4|8.25|8|7.85|20|25|15
-MG09012|PG9|4.00–8.00|15|10.2|8.2|8.5|21.5|27|18.9
-MG11007|PG11|5.00–10.00|18.4|13.4|10.5|8.5|26.5|30.5|21.9
-MG13014|PG13.5|4.00–8.00|20.4|15|12|8.75|26.2|29|23.8
-MG16015|PG16|4.00–8.00|15.85|10.8|11|9.8|26.3|29|22
-MG21008|PG21|13.00–18.00|28|22.5|18.1|11.2|30|35|32.8
-MG29009|PG29|18.00–25.00|37.1|30.7|26.3|10.5|35|40|42.3
-MG36010|PG36|22.00–32.00|46.9|41.3|33.2|13.2|43|50|54.2
-MG48013|PG48|37.00–44.00|58.7|52.5|44.8|15|52|65|70`),
-        t("Dimension & Packaging (Metric)", "CODE|Thread|Type|Cable Range", `
-MG12001|M12×1.5|3.00–6.50|11.85|7.45|7.85|7.85|20|25|15
-MG20003|M20×1.5|6.00–12.00|19.5|14.65|12.5|10.85|25.8|31.5|24
-MG32004|M32×1.5|18.00–25.00|31.9|26.5|26|16.15|35.7|40.5|41.9
-MG40005|M40×1.5|22.00–32.00|39.9|34.6|33.35|13|45|51.5|50
-MG50006|M50×1.5|30.00–38.00|50|43|38.5|14.5|41.5|49.25|58.4`),
+        t("Dimension & Packaging (PG)", "CODE|Thread|Cable Range", `
+MGBPG07|PG7|2.00–6.50
+MGBPG09|PG9|3.00–8.00
+MGBPG11|PG11|4.00–10.00
+MGBPG13|PG13.5|5.00–12.00
+MGBPG16|PG16|8.00–14.00
+MGBPG21|PG21|11.00–18.00
+MGBPG29|PG29|16.00–25.00
+MGBPG36|PG36|22.00–32.00
+MGBPG42|PG42|28.00–38.00
+MGBPG48|PG48|34.00–44.00`),
+        t("Dimension & Packaging (Metric)", "CODE|Thread|Cable Range", `
+MGBM012|M12×1.5|2.00–6.50
+MGBM016|M16×1.5|3.00–8.00
+MGBM020|M20×1.5|5.00–12.00
+MGBM025|M25×1.5|9.00–16.00
+MGBM032|M32×1.5|12.00–21.00
+MGBM040|M40×1.5|18.00–28.00
+MGBM050|M50×1.5|26.00–36.00
+MGBM063|M63×1.5|36.00–48.00`),
       ],
     },
 
@@ -259,24 +267,26 @@ MG50006|M50×1.5|30.00–38.00|50|43|38.5|14.5|41.5|49.25|58.4`),
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
       tables: [
-        t("Dimension & Packaging (PG)", "CODE|Thread|Ø A|Ø B|L1|Hex C", `
-MN0715|PG7|11.5|21|5.2|19.2
-MN09016|PG9|14.5|24.1|4.85|22.4
-MN11008|PG11|17.7|26|5|23.9
-MN13009|PG13.50|19.4|28.5|5.9|26.4
-MN16010|PG16|21.3|5.95|32.3|30
-MN21011|PG21|27.25|38.9|7|35.4
-MN29012|PG29|36.1|50.4|7.8|46
-MN36013|PG36|46|66|7.8|59.7
-MN48014|PG48|58.2|78|8|70`),
-        t("Dimension & Packaging (Metric)", "CODE|Thread|Ø A|Ø B|L1|Hex C", `
-MN12001|M12×1.5|10.6|19.7|5.1|18.15
-MN16002|M16×1.5|14.5|24.1|5|21.95
-MN20003|M20×1.5|19|28.8|6|26
-MN25004|M25×1.5|23.8|34.5|6.8|31.5
-MN32005|M32×1.5|31|46|7|42
-MN40006|M40×1.5|38.4|56.2|8|50
-MN50007|M50×1.5|49|66|7.8|59.9`),
+        t("Dimension & Packaging (PG)", "CODE|Thread|Height|Hex", `
+MLNBPG07|PG7|2.8|15
+MLNBPG09|PG9|2.8|18
+MLNBPG11|PG11|3|21
+MLNBPG13|PG13.50|3|23
+MLNBPG16|PG16|3|26
+MLNBPG21|PG21|3.5|32
+MLNBPG29|PG29|4|41
+MLNBPG36|PG36|5|51
+MLNBPG42|PG42|5|65
+MLNBPG48|PG48|5.5|69`),
+        t("Dimension & Packaging (Metric)", "CODE|Thread|Height|Hex", `
+MLNBM12|M12×1.5|2.8|15
+MLNBM16|M16×1.5|2.8|19
+MLNBM20|M20×1.5|3|24
+MLNBM25|M25×1.5|3.5|30
+MLNBM32|M32×1.5|4|36
+MLNBM40|M40×1.5|5|46
+MLNBM50|M50×1.5|5|60
+MLNBM63|M63×1.5|6|70`),
       ],
     },
 
