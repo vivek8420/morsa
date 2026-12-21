@@ -254,7 +254,7 @@ MG50006|M50×1.5|30.00–38.00|50|43|38.5|14.5|41.5|49.25|58.4`),
 
     /* ---------------- LOCK NUTS – BRASS (from All Product Data Sheet - Page 12) ---------------- */
     {
-      id: "lock-nuts-brass", name: "Lock Nuts – Brass", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
+      id: "lock-nuts-brass", name: "Lock Nuts – Brass", cat: "glands", img: "lock-nuts-brass", tag: "IP68 · Brass", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated brass lock nuts for securing cable glands. Available in PG and Metric thread types.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Nickel Plated Brass"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
