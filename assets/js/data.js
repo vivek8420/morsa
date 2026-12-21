@@ -22,7 +22,7 @@
   const PRODUCTS = [
     /* ---------------- CABLE GLANDS – NYLON (from All Product Data Sheet - Page 3) ---------------- */
     {
-      id: "cable-glands-nylon", name: "Cable Glands – Nylon", cat: "glands", img: "cable-glands-pa6", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
+      id: "cable-glands-nylon", name: "Cable Glands – Nylon", cat: "glands", img: "cable-glands-pa6", diagram: "cable-glands-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated polyamide 6 cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
