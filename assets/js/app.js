@@ -370,6 +370,7 @@
           <button class="btn btn--primary" id="pdAdd">+ Add to enquiry</button>
           <a class="btn btn--ghost" href="https://wa.me/${COMPANY.phoneRaw}?text=${encodeURIComponent(`Hello MORSA, I'd like a quote / datasheet for: ${p.name}`)}" target="_blank" rel="noopener">Ask on WhatsApp</a>
         </div>
+        ${p.diagram ? `<figure class="pd__diagram"><img src="${img(p.diagram)}" alt="${esc(p.name)} dimension drawing" /></figure>` : ""}
         ${tabs.length ? `<div class="ptabs">${tabs.map((t, i) => `<button class="ptab ${i === activeTab ? "is-active" : ""}" data-t="${i}">${esc(t.label)}</button>`).join("")}</div>
         ${tabs.map((t, i) => `<div class="ppanel ${i === activeTab ? "is-active" : ""}" data-p="${i}">${t.html}</div>`).join("")}` : `<p class="note">Sizes and variants available on request — add to your enquiry list and we'll send the datasheet.</p>`}
       </div></div>`;

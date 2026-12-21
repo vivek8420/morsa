@@ -48,7 +48,7 @@ MG50006|M50×1.5|30.00–38.00|50|43|38.5|14.5|41.5|49.25|58.4`),
 
     /* ---------------- LOCK NUTS – NYLON (from All Product Data Sheet - Page 4) ---------------- */
     {
-      id: "lock-nuts-nylon", name: "Lock Nuts – Nylon", cat: "glands", img: "lock-nuts-pa6", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
+      id: "lock-nuts-nylon", name: "Lock Nuts – Nylon", cat: "glands", img: "lock-nuts-pa6", diagram: "lock-nuts-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated polyamide 6 lock nuts for securing cable glands. Available in PG and Metric thread types.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
@@ -76,7 +76,7 @@ MN50007|M50×1.5|49|66|7.8|59.9`),
 
     /* ---------------- CONDUIT GLANDS – NYLON (from All Product Data Sheet - Page 5) ---------------- */
     {
-      id: "conduit-glands-nylon", name: "Conduit Glands – Nylon", cat: "conduit", img: "conduit-glands-pa6", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
+      id: "conduit-glands-nylon", name: "Conduit Glands – Nylon", cat: "conduit", img: "conduit-glands-pa6", diagram: "conduit-glands-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
       desc: "Polyamide 6 conduit glands for connecting flexible conduits. IP68 rated with easy assembly and handling.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"]],
@@ -126,7 +126,7 @@ MELM050|M50×1.5|54.5|16`),
 
     /* ---------------- MOUNTING BRACKET (from All Product Data Sheet - Page 7) ---------------- */
     {
-      id: "mounting-bracket", name: "Mounting Bracket", cat: "fittings", img: "mounting-bracket", tag: "Mounting bracket", ip: "IP68", temp: [-30, 100],
+      id: "mounting-bracket", name: "Mounting Bracket", cat: "fittings", img: "mounting-bracket", diagram: "mounting-bracket-diagram", tag: "Mounting bracket", ip: "IP68", temp: [-30, 100],
       desc: "Polyamide 6 mounting bracket for securing conduit and enclosure components. Fixed mounting points with IP68 sealing.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Type", "Mounting Bracket"], []],
@@ -207,7 +207,7 @@ MGCP150|6″|150|165|550|10`),
 
     /* ---------------- CONDUIT GLAND – ZINC ALLOY (from All Product Data Sheet - Page 10) ---------------- */
     {
-      id: "conduit-gland-zinc", name: "Conduit Gland – Zinc Alloy", cat: "fittings", img: "conduit-gland-zinc", tag: "Zinc Alloy · PG / Metric", temp: [-40, 100],
+      id: "conduit-gland-zinc", name: "Conduit Gland – Zinc Alloy", cat: "fittings", img: "conduit-gland-zinc", diagram: "conduit-gland-zinc-alloy-diagram", tag: "Zinc Alloy · PG / Metric", temp: [-40, 100],
       desc: "Zinc alloy conduit glands for connecting flexible conduits. Made of high-quality thickened zinc alloy with chemigums and iron sheet components.",
       features: [...BASE],
       specs: [["Material", "Zinc Alloy (A.C and F) / Chemigum (B.E) / Iron Sheet (D)"], ["Operation Temperature", "-40°C to +100°C"], ["Thread Types", "PG & Metric"]],
