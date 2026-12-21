@@ -13,7 +13,7 @@
   const BASE = ["High fatigue life", "Halogen free", "RoHS compliant", "UV resistant", "High impact strength", "Abrasion resistant"];
 
   const CATEGORIES = [
-    { id: "glands", name: "Cable Glands & Plugs" },
+    { id: "glands", name: "Cable Glands" },
     { id: "conduit", name: "Flexible Conduit" },
     { id: "fittings", name: "Conduit Fittings" },
     { id: "panel", name: "Panel Accessories" },
@@ -22,7 +22,7 @@
   const PRODUCTS = [
     /* ---------------- CABLE GLANDS – NYLON (from All Product Data Sheet - Page 3) ---------------- */
     {
-      id: "cable-glands-nylon", name: "Cable Glands – Nylon", cat: "glands", img: "cable-glands-pa6", diagram: "cable-glands-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
+      id: "cable-glands-nylon", name: "Cable Glands", cat: "glands", img: "cable-glands-pa6", diagram: "cable-glands-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated polyamide 6 cable glands with reliable cable entry, strain relief and IP68 protection. Available in PG and Metric threads.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
@@ -48,7 +48,7 @@ MG50006|M50×1.5|30.00–38.00|50|43|38.5|14.5|41.5|49.25|58.4`),
 
     /* ---------------- LOCK NUTS – NYLON (from All Product Data Sheet - Page 4) ---------------- */
     {
-      id: "lock-nuts-nylon", name: "Lock Nuts – Nylon", cat: "glands", img: "lock-nuts-pa6", diagram: "lock-nuts-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
+      id: "lock-nuts-nylon", name: "Lock Nuts", cat: "glands", img: "lock-nuts-pa6", diagram: "lock-nuts-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
       desc: "Nickel-plated polyamide 6 lock nuts for securing cable glands. Available in PG and Metric thread types.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"], []],
@@ -76,7 +76,7 @@ MN50007|M50×1.5|49|66|7.8|59.9`),
 
     /* ---------------- CONDUIT GLANDS – NYLON (from All Product Data Sheet - Page 5) ---------------- */
     {
-      id: "conduit-glands-nylon", name: "Conduit Glands – Nylon", cat: "conduit", img: "conduit-glands-pa6", diagram: "conduit-glands-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
+      id: "conduit-glands-nylon", name: "Conduit Glands", cat: "fittings", img: "conduit-glands-pa6", diagram: "conduit-glands-nylon-diagram", tag: "IP68 · Nylon", ip: "IP68", temp: [-30, 100],
       desc: "Polyamide 6 conduit glands for connecting flexible conduits. IP68 rated with easy assembly and handling.",
       features: [...BASE, "Easy to Assemble", "Easy to Handling"],
       specs: [["Material", "Polyamide 6 (Nylon)"], ["Protection Class", "IP68"], ["Operation Temperature", "-30°C to +100°C"], ["Thread Types", "PG & Metric"]],
